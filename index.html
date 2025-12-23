@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Timer Project</title>
+<link rel="icon" href="https://media.istockphoto.com/id/931336618/vector/clock-vector-icon-isolated.jpg?s=612x612&w=0&k=20&c=I8EBJl8i6olqcrhAtKko74ydFEVbfCQ6s5Pbsx6vfas=">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark">
+
+<div class="timer-card">
+  <div class="timer-title">Countdown Timer</div>
+
+  <div class="time-display" id="timeDisplay">00:00</div>
+
+  <input type="number" class="time-input" id="timeInput" placeholder="Enter seconds">
+
+  <div class="btn-box">
+    <button class="btn start" id="startBtn">Start</button>
+    <button class="btn stop" id="stopBtn">Stop</button>
+  </div>
+
+  <button class="btn theme" id="themeBtn">Change Theme</button>
+
+  <div class="status" id="statusMsg"></div>
+</div>
+
+<audio id="endMusic" loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
+</audio>
+
+<script src="script.js">
+
+</script>
+
+</body>
+</html>
